@@ -1,0 +1,6 @@
+com/delivery/api/fixture/DriverFixture.class
+com/delivery/api/domain/driver/service/DriverServiceTest.class
+com/delivery/api/fixture/UserFixture.class
+com/delivery/api/domain/order/service/OrderServiceTest.class
+com/delivery/api/fixture/RestaurantFixture.class
+com/delivery/api/shared/util/GeoUtilsTest.class
